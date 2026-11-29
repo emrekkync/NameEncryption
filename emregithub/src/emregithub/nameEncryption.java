@@ -22,8 +22,7 @@ public class nameEncryption {
 		        }
 		        
 		        if (gecersizKarakterVar) {
-		            System.out.println(isim
-		                    + " contains character(s) different from lower case English characters");
+		            System.out.println(isim + " contains character(s) different from lower case English characters");
 		        } else {
 		            char[] alfabe = {
 		                'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j',
