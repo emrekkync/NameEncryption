@@ -35,7 +35,7 @@ public class nameEncryption {
 		            for (int i = 0; i < isim.length(); i++) {
 		                char harf = isim.charAt(i);
 		                int harfIndeksi = 0;
-		                // Harfin alfabedeki indeksini bulur
+		                
 		                for (int j = 0; j < alfabe.length; j++) {
 		                    if (harf == alfabe[j]) {
 		                        harfIndeksi = j;
